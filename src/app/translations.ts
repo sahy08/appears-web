@@ -71,9 +71,9 @@ export const translations: Record<Lang, CVTranslation> = {
     heroTitle: 'Ingeniero de Software · Desarrollador Backend &amp; AI · Automatización',
     heroView: '↗ Ver CV',
     heroDownload: '⬇ Descargar',
-    contactLocation: 'Ñuñoa, Santiago, Chile',
+    contactLocation: 'Santiago de Chile',
     summaryTitle: 'Resumen Profesional',
-    summaryText: `Ingeniero Informático <strong>egresado con Máximo Honor</strong> con más de 4 años de experiencia en desarrollo backend,
+    summaryText: `Ingeniero Informático <strong>titulado con Máximo Honor</strong> con más de 4 años de experiencia en desarrollo backend,
       automatización de procesos y gestión operacional en el sector asegurador. Especializado en desarrollo backend
       (<strong>.NET, Python</strong>), integración de soluciones de <strong>IA/LLM</strong> y arquitecturas cloud. Participé en el
       programa internacional <strong>Move On ELA 2025 de Bupa</strong>, trabajando junto a un equipo de ingeniería de IA en la
@@ -137,6 +137,12 @@ export const translations: Record<Lang, CVTranslation> = {
     projectsTitle: 'Proyectos Destacados',
     projects: [
       {
+        title: 'Sistema de Clasificación y Verificación de Documentos con IA',
+        context: 'Proyecto de título · Universidad Mayor · 2026',
+        desc: 'Prototipo que clasifica documentos de forma automática y verifica su contenido con modelos de IA. Desarrollado como proyecto de título de Ingeniería Informática.',
+        stack: []
+      },
+      {
         title: 'Agente de Procesamiento de Documentos con LLM',
         context: 'Personal / Freelance',
         desc: 'Pipeline en Python con integración de modelos LLM (Ollama / Open-WebUI) para extracción y análisis automatizado de documentos. Arquitectura modular con API REST y procesamiento asíncrono.',
@@ -160,18 +166,19 @@ export const translations: Record<Lang, CVTranslation> = {
     ],
     educationTitle: 'Formación Académica',
     education: [
-      { degree: 'Ingeniería Informática', honor: 'Egresado con Máximo Honor', institution: 'Universidad Mayor, Chile', date: '2021 – 2025' },
+      { degree: 'Ingeniería Informática', honor: 'Titulado con Máximo Honor', institution: 'Universidad Mayor, Chile', date: '2021 – 2026' },
       { degree: 'Administración Comercial', institution: 'Universidad de Carabobo, Venezuela', date: '2013 – 2017' },
     ],
-    honor: 'Egresado con Máximo Honor',
+    honor: 'Titulado con Máximo Honor',
     certsTitle: 'Certificaciones',
     certsHeaders: ['Certificación', 'Institución', 'Año'],
     certs: [
       { name: 'Cisco CyberOps Associate', institution: 'Cisco Networking Academy', year: '2024' },
       { name: 'Cisco Cybersecurity Essentials', institution: 'Cisco Networking Academy', year: '2024' },
+      { name: 'Cisco Introduction to Cybersecurity', institution: 'Cisco Networking Academy', year: '2024' },
       { name: 'Cisco Networking (CCNA fundamentos)', institution: 'Cisco Networking Academy', year: '2023' },
       { name: 'Cambridge English Placement Test (B2)', institution: 'Cambridge Assessment', year: '2021' },
-      { name: 'Power BI (20 hrs)', institution: 'ProgramBI', year: '2020' },
+      { name: 'Curso Aplicado Power BI (20 hrs)', institution: 'ProgramBI', year: '2020' },
       { name: 'SQL Server Aplicado (15 hrs)', institution: 'ProgramBI', year: '2020' },
       { name: 'Excel Avanzado (50 hrs)', institution: 'OTC Capacitación Ltda.', year: '2019' },
       { name: 'Pentester / Ethical Hacking (28 hrs)', institution: 'Centro Lazarus', year: '2017' },
@@ -193,7 +200,7 @@ export const translations: Record<Lang, CVTranslation> = {
     heroTitle: 'Software Engineer · Backend &amp; AI Developer · Automation',
     heroView: '↗ View CV',
     heroDownload: '⬇ Download',
-    contactLocation: 'Ñuñoa, Santiago, Chile',
+    contactLocation: 'Santiago, Chile',
     summaryTitle: 'Professional Summary',
     summaryText: `Computer Engineer <strong>graduated with Highest Honors</strong> with over 4 years of experience in backend development,
       process automation and operational management in the insurance sector. Specialized in backend development
@@ -259,6 +266,12 @@ export const translations: Record<Lang, CVTranslation> = {
     projectsTitle: 'Featured Projects',
     projects: [
       {
+        title: 'AI-Based Document Classification and Verification System',
+        context: 'Capstone project · Universidad Mayor · 2026',
+        desc: 'Prototype that automatically classifies documents and verifies their content using AI models. Developed as the capstone project for the Computer Engineering degree.',
+        stack: []
+      },
+      {
         title: 'Document Processing Agent with LLM',
         context: 'Personal / Freelance',
         desc: 'Python pipeline with LLM model integration (Ollama / Open-WebUI) for automated document extraction and analysis. Modular architecture with REST API and asynchronous processing.',
@@ -282,7 +295,7 @@ export const translations: Record<Lang, CVTranslation> = {
     ],
     educationTitle: 'Education',
     education: [
-      { degree: 'Computer Engineering', honor: 'Graduated with Highest Honors', institution: 'Universidad Mayor, Chile', date: '2021 – 2025' },
+      { degree: 'Computer Engineering', honor: 'Graduated with Highest Honors', institution: 'Universidad Mayor, Chile', date: '2021 – 2026' },
       { degree: 'Business Administration', institution: 'Universidad de Carabobo, Venezuela', date: '2013 – 2017' },
     ],
     honor: 'Graduated with Highest Honors',
@@ -291,9 +304,10 @@ export const translations: Record<Lang, CVTranslation> = {
     certs: [
       { name: 'Cisco CyberOps Associate', institution: 'Cisco Networking Academy', year: '2024' },
       { name: 'Cisco Cybersecurity Essentials', institution: 'Cisco Networking Academy', year: '2024' },
+      { name: 'Cisco Introduction to Cybersecurity', institution: 'Cisco Networking Academy', year: '2024' },
       { name: 'Cisco Networking (CCNA Fundamentals)', institution: 'Cisco Networking Academy', year: '2023' },
       { name: 'Cambridge English Placement Test (B2)', institution: 'Cambridge Assessment', year: '2021' },
-      { name: 'Power BI (20 hrs)', institution: 'ProgramBI', year: '2020' },
+      { name: 'Applied Power BI Course (20 hrs)', institution: 'ProgramBI', year: '2020' },
       { name: 'Applied SQL Server (15 hrs)', institution: 'ProgramBI', year: '2020' },
       { name: 'Advanced Excel (50 hrs)', institution: 'OTC Capacitación Ltda.', year: '2019' },
       { name: 'Pentester / Ethical Hacking (28 hrs)', institution: 'Centro Lazarus', year: '2017' },
