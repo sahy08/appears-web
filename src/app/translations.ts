@@ -69,8 +69,8 @@ export const translations: Record<Lang, CVTranslation> = {
     themeLight: 'Modo claro',
     themeDark: 'Modo oscuro',
     heroTitle: 'Ingeniero de Software · Desarrollador Backend &amp; AI · Automatización',
-    heroView: '↗ Ver CV',
-    heroDownload: '⬇ Descargar',
+    heroView: 'Ver CV',
+    heroDownload: 'Descargar PDF',
     contactLocation: 'Santiago de Chile',
     summaryTitle: 'Resumen Profesional',
     summaryText: `Ingeniero Informático <strong>titulado con Máximo Honor</strong> con más de 4 años de experiencia en desarrollo backend,
@@ -83,9 +83,9 @@ export const translations: Record<Lang, CVTranslation> = {
     jobs: [
       {
         title: 'Bupa Chile / Sanitas España — Move On ELA 2025',
-        meta: '🇪🇸 España · 2025',
-        badge: '🌍 Experiencia Internacional',
-        bilateral: '🇨🇱 Intercambio Bupa Chile ↔ Sanitas España',
+        meta: 'España · 2025',
+        badge: 'Experiencia Internacional',
+        bilateral: 'Intercambio Bupa Chile ↔ Sanitas España',
         desc: `Seleccionado para participar en <strong>Move On ELA 2025</strong>, programa de intercambio laboral internacional entre
           Bupa Chile y Sanitas España, con foco en la mejora de la experiencia del cliente en canales digitales de atención.`,
         bullets: [
@@ -198,8 +198,8 @@ export const translations: Record<Lang, CVTranslation> = {
     themeLight: 'Light mode',
     themeDark: 'Dark mode',
     heroTitle: 'Software Engineer · Backend &amp; AI Developer · Automation',
-    heroView: '↗ View CV',
-    heroDownload: '⬇ Download',
+    heroView: 'View CV',
+    heroDownload: 'Download PDF',
     contactLocation: 'Santiago, Chile',
     summaryTitle: 'Professional Summary',
     summaryText: `Computer Engineer <strong>graduated with Highest Honors</strong> with over 4 years of experience in backend development,
@@ -212,9 +212,9 @@ export const translations: Record<Lang, CVTranslation> = {
     jobs: [
       {
         title: 'Bupa Chile / Sanitas Spain — Move On ELA 2025',
-        meta: '🇪🇸 Spain · 2025',
-        badge: '🌍 International Experience',
-        bilateral: '🇨🇱 Exchange: Bupa Chile ↔ Sanitas Spain',
+        meta: 'Spain · 2025',
+        badge: 'International Experience',
+        bilateral: 'Exchange: Bupa Chile ↔ Sanitas Spain',
         desc: `Selected to participate in <strong>Move On ELA 2025</strong>, Bupa's international job exchange program between
           Bupa Chile and Sanitas Spain, focused on improving customer experience across digital service channels.`,
         bullets: [
