@@ -138,7 +138,7 @@ export const translations: Record<Lang, CVTranslation> = {
     projects: [
       {
         title: 'Sistema de Clasificación y Verificación de Documentos con IA',
-        context: 'Proyecto de título · Universidad Mayor · 2026',
+        context: 'Proyecto de título · Universidad Mayor · 2025',
         desc: 'Prototipo que clasifica documentos de forma automática y verifica su contenido con modelos de IA. Desarrollado como proyecto de título de Ingeniería Informática.',
         stack: []
       },
@@ -267,7 +267,7 @@ export const translations: Record<Lang, CVTranslation> = {
     projects: [
       {
         title: 'AI-Based Document Classification and Verification System',
-        context: 'Capstone project · Universidad Mayor · 2026',
+        context: 'Capstone project · Universidad Mayor · 2025',
         desc: 'Prototype that automatically classifies documents and verifies their content using AI models. Developed as the capstone project for the Computer Engineering degree.',
         stack: []
       },
